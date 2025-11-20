@@ -1,0 +1,13 @@
+#define FAN_PIN 11
+
+void setup() {
+  pinMode(FAN_PIN, OUTPUT);
+}
+
+void loop() {
+  analogWrite(FAN_PIN, 255); // full speed
+  delay(6000);
+
+  analogWrite(FAN_PIN, 0);
+  delay(10000);
+}
