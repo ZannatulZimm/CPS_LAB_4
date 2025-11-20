@@ -1,0 +1,17 @@
+#define FAN_PIN 9
+
+void setup() {
+  pinMode(FAN_PIN, OUTPUT);
+}
+
+void loop() {
+
+  delay(15000); // wait 15 seconds
+
+  for (int speed = 50; speed <= 255; speed += 40) {
+    analogWrite(FAN_PIN, speed);
+    delay(1000);
+  }
+
+  analogWrite(FAN_PIN, 0); // turn off
+}
