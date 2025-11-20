@@ -1,0 +1,17 @@
+// Exercise 4 - optocoupler switching: fan on 3s, off 10s
+const int controlPin = 8; // drives opto LED via resistor
+
+void setup() {
+  pinMode(controlPin, OUTPUT);
+  digitalWrite(controlPin, LOW);
+}
+
+void loop() {
+  // Turn fan on for 3 seconds
+  digitalWrite(controlPin, HIGH);
+  delay(3000);
+
+  // Turn fan off for 10 seconds
+  digitalWrite(controlPin, LOW);
+  delay(10000);
+}
