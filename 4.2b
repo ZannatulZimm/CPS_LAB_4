@@ -1,0 +1,19 @@
+#define FAN_PIN 9
+#define POT_PIN A0
+
+void setup() {
+  pinMode(FAN_PIN, OUTPUT);
+}
+
+void loop() {
+
+  delay(15000);
+
+  int potValue = analogRead(POT_PIN);       // 0–1023
+  int pwmValue = map(potValue, 0, 1023, 0, 255);
+
+  analogWrite(FAN_PIN, pwmValue);
+  delay(5000);
+
+  analogWrite(FAN_PIN, 0);
+}
